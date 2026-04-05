@@ -1,0 +1,5 @@
+{
+  "name": "LifeKey - Smart Emergency QR",
+  "description": "A modern emergency response system using QR codes to provide critical medical info and emergency contacts instantly.",
+  "requestFramePermissions": ["geolocation"]
+}
